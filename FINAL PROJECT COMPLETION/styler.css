@@ -1,0 +1,169 @@
+:root {
+  --primary: #e2cd0f;
+  --accent: #df5e08;
+  --bg-light: #9b1212;
+  --text-dark: #720606;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+header, footer {
+  background-color: var(--primary);
+  color: #0981e2;
+  padding: 1rem;
+  text-align: center;
+}
+
+header img {
+  margin: 0 auto 0.5rem auto;
+  animation: gentlePulse 3s infinite ease-in-out;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+nav a {
+  position: relative;
+  color: #eaee0a;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--accent);
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a:focus::after {
+  width: 100%;
+}
+
+
+.hero {
+  background-image: url("paper.gif");
+  background-color: #ddcf0848;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid var(--accent);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  background: #940303;
+  padding: 1.5rem;
+  border: 1px solid #b98903c5;
+  border-radius: 6px;
+  animation: fadeSlideUp 0.6s ease-out;
+  .card a {
+  color: #e07a05;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.card a:hover,
+.card a:focus {
+  color: #f59e0b;
+}
+
+}
+
+.card ul {
+  margin-left: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  border: 1px solid #c8dd078c;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+th {
+  background-color: var(--primary);
+  color: #f7f307;
+}
+
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+
+@media (min-width: 768px) {
+  .grid-container {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+:root {
+  --primary: #eb9b06;   /* Changing around the bush */
+  --accent: #6e2407;    /* Reversing around a different color */
+  --bg-light: #99570bef;  /* Were swapping this out with a different color */
+  --text-dark: #e2610b;
+}
