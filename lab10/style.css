@@ -1,0 +1,71 @@
+body {
+    background-color: #d4d108;
+    font-family: "Archivo Black", sans-serif;
+}
+
+h1 {
+    color: rgba(11, 184, 132, 0.534);
+}
+
+.where-I-learn {
+    color: rgba(96, 223, 12, 0.521);
+    font-size: 24px;
+}
+
+nav a {
+    color: bisque;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+body {
+  font-family: "Archivo Black", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #7e853f;
+}
+h1, h2, h3 {
+  font-family: Georgia, "Archivo Black", serif;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #a7aa0b;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #abbd0c;
+  padding-bottom: 0.35rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+ul, ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1.15rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+p, code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95rem;
+}
